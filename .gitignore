@@ -1,0 +1,30 @@
+# Entorno virtual
+.venv/
+.env
+.env.*
+!.env.example
+
+output/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Datos y videos
+data/input/*
+data/temporary/*
+outputs/*
+
+# Base de datos local
+*.db
+*.sqlite
+*.sqlite3
+
+# Configuración local
+.env
+.vscode/
